@@ -1,20 +1,20 @@
 #include <iostream>
 #include <string>
-using namespace std;
+
 struct press{
-    string passwork;
-    string user;
+    std::string passwork;
+    std::string user;
 };
 press click; press clickpass;
 press click1; press clickpass1;
 int main(){
-    cout << "create enter user: " << flush; cin >> click.user;
-    cout << "create enter passwork: " << flush; cin >> clickpass.passwork;
-    cout << "login" << endl;
+    std::cout << "create enter user: " << std::flush; std::cin >> click.user;
+    std::cout << "create enter passwork: " << std::flush; std::cin >> clickpass.passwork;
+    std::cout << "login" << std::endl;
     do{
-    cout << "enter user: " << flush; cin >> click1.user;
-    cout << "enter passwork: " << flush; cin >> clickpass1.passwork;
+    std::cout << "enter user: " << std::flush; std::cin >> click1.user;
+    std::cout << "enter passwork: " << std::flush; std::cin >> clickpass1.passwork;
     }while((click1.user != click.user) || (clickpass1.passwork != clickpass.passwork));
-    cout << "correct" << endl;
+    std::cout << "correct" << std::endl;
     return 0;
 }
